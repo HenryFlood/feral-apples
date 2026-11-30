@@ -1,3 +1,9 @@
 body {
   background: red;
 }
+
+.apple-cont {
+  width: 100%;
+  display: flex;
+  align-self: center;
+}
