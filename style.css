@@ -1,9 +1,31 @@
 body {
-  background: red;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at center, #f63e3b, #4b1b1b);
 }
 
 .apple-cont {
-  width: 100%;
-  display: flex;
-  align-self: center;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+@keyframes apple-move {
+    from {
+        transform: scale(1) translateY(0px);
+    }
+
+    50% {
+        transform: scale(1.1) translateY(10%);
+    }
+
+    to {
+        transform: scale(1) translateY(0px);
+    }
+}
+
+img {
+    animation: apple-move 1s infinite;
 }
