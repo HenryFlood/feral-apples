@@ -5,6 +5,7 @@ body {
     flex-direction: column;
     background: radial-gradient(circle at center, #f63e3b, #4b1b1b);
     font-family: monospace;
+    overflow: hidden;
 }
 
 .apple-cont {
